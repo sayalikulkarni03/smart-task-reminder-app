@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "com.example.smarttaskreminder.app-merged_res-33:/layout_activity_alarm.xml.flat",
+        "source": "com.example.smarttaskreminder.app-main-35:/layout/activity_alarm.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\layout_item_task.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\layout\\item_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-hdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-mdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\layout_activity_statistics.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\layout\\activity_statistics.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\layout_activity_calendar.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\layout\\activity_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\layout_activity_update_task.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\layout\\activity_update_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\layout_activity_password_setup.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\layout\\activity_password_setup.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\layout_activity_add_task.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\layout\\activity_add_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-xxxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-xxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-xhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\layout_activity_forgot_password.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\layout\\activity_forgot_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\layout_activity_hidden_tasks.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\layout\\activity_hidden_tasks.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-merged_res-33:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Sayali\\.gradle\\daemon\\8.5\\com.example.smarttaskreminder.app-main-35:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    }
+]
